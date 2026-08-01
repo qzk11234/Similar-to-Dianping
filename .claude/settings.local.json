@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn clean *)",
+      "Bash(bash -c 'ls /d/lesson/nginx-1.18.0/conf/ 2>&1; ls /mnt/d/lesson/nginx-1.18.0/conf/ 2>&1; find /d/lesson -name \"nginx.conf\" 2>/dev/null; find /mnt/d/lesson -name \"nginx.conf\" 2>/dev/null')",
+      "Bash(bash -c 'cat /d/lesson/nginx-1.18.0/conf/nginx.conf 2>&1 || cat /mnt/d/lesson/nginx-1.18.0/conf/nginx.conf 2>&1 || echo \"Cannot read nginx.conf\"')",
+      "Bash(bash -c 'wmic process where \"processid=15184\" get commandline 2>/dev/null || powershell -c \"Get-Process -Id 15184 | Select-Object Path\" 2>/dev/null')",
+      "Bash(bash -c 'ls \"F:/develop/nginx/nginx-1.18.0/conf/\"')"
+    ]
+  }
+}
